@@ -1,0 +1,6 @@
+{
+  "name": "PulseGuard",
+  "description": "AI-powered heart health monitoring with simulated biometric detection, clinical guidance, and personalized wellness plans.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["AI Assistant", "Cardiovascular Monitoring"]
+}
